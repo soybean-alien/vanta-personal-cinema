@@ -60,18 +60,18 @@
     }
   },
   "devDependencies": {
-    "@fontsource-variable/jost": "^5.3.0",
-    "@types/react": "^19.3.1",
+    "@fontsource-variable/jost": "^5.3.1",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
-    "electron": "^45.4.1",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "gifenc": "^1.0.3",
     "pngjs": "^7.0.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
   },
   "dependencies": {
     "electron-updater": "^6.8.11"
